@@ -2,10 +2,10 @@
 
 Um Cientista de Dados, focado em:
 - 📊 Data Science & Análise de Dados
-- 📈 Mercado Financeiro & Macroeconomia
 - 💻 Python, R, Estatística, SQL e Power BI.
+- 📈 Mercado Financeiro & Macroeconomia
   
-Sou apaixonado por tecnologia e mercado financeiro!
+Apaixonado por tecnologia!
 
 <div style="display: inline-block"> 
   <a href="https://www.linkedin.com/in/thiago-r-campregher/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
