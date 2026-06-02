@@ -1,9 +1,9 @@
 # Ola, Eu sou Thiago Campregher! :wave: :vulcan_salute:
 
 Um Cientista de Dados, focado em:
-- 📊 Data Science & Análise de Dados
-- 💻 Python, R, Estatística, SQL e Power BI.
-- 📈 Mercado Financeiro & Macroeconomia
+- 📊 Matemática e Estatística
+- 💻 Python, R, Machine Learning, SQL e Power BI
+- 📈 Numpy | Pandas | Matplotlib + Seaborn | Scipy | Statsmodels | Scikit-learn | XGBoost | LightGBM | PyTorch | MLflow 
   
 Apaixonado por tecnologia!
 
